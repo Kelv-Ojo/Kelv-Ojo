@@ -39,3 +39,8 @@ MySQL, Flask, PHP, Deno, VS Code and Jupyter: the inspected public files and rec
 Do not add a technology just to fill a badge row. Update this evidence record when code or a clearly attributable work sample is recovered.
 
 DAX is not promoted as a verified core skill: PBIX artefacts alone do not demonstrate that each measure was authored or checked. Random Forest is supported by the dissertation and the public scikit-learn classification pipeline. Tool evidence establishes exposure, not interview readiness; Kelvin should practise explaining the linked implementations.
+
+
+## Tech stack additions requested 8 November 2026
+
+The profile now includes the following user-selected technologies in the existing categories. Their inclusion does not certify proficiency or claim a public implementation for every tool: R, DAX, Power Query (M), Seaborn, Plotly, Tableau, TensorFlow / Keras, PyTorch, Statsmodels, Jupyter Notebook, VS Code, Docker, GitHub Actions, Flask, Apache Spark / PySpark, MySQL, PostgreSQL. The evidence recorded above remains scoped to the artefacts actually inspected. The earlier exclusion notes describe the previous review, not the current display policy.

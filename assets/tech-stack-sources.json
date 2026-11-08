@@ -1,0 +1,70 @@
+[
+  {
+    "technology": "R",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg"
+  },
+  {
+    "technology": "DAX",
+    "icon_source": "Locally typeset label tile; not an official logo"
+  },
+  {
+    "technology": "Power Query (M)",
+    "icon_source": "Locally typeset label tile; not an official logo"
+  },
+  {
+    "technology": "Seaborn",
+    "icon_source": "Locally typeset label tile; not an official logo"
+  },
+  {
+    "technology": "Plotly",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg"
+  },
+  {
+    "technology": "Tableau",
+    "icon_source": "Locally typeset label tile; not an official logo"
+  },
+  {
+    "technology": "TensorFlow / Keras",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg"
+  },
+  {
+    "technology": "PyTorch",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg"
+  },
+  {
+    "technology": "Statsmodels",
+    "icon_source": "Locally typeset label tile; not an official logo"
+  },
+  {
+    "technology": "Jupyter Notebook",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg"
+  },
+  {
+    "technology": "VS Code",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"
+  },
+  {
+    "technology": "Docker",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"
+  },
+  {
+    "technology": "GitHub Actions",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"
+  },
+  {
+    "technology": "Flask",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg"
+  },
+  {
+    "technology": "Apache Spark / PySpark",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg"
+  },
+  {
+    "technology": "MySQL",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"
+  },
+  {
+    "technology": "PostgreSQL",
+    "icon_source": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"
+  }
+]

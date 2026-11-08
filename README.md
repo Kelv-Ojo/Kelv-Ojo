@@ -67,29 +67,29 @@ The default demo uses exact intent matches. The optional earlier neural model an
 
 ## Technology stack
 
-These tools are grounded in the linked code, reporting artefacts or documented research. [View the evidence](TECHNOLOGY-EVIDENCE.md).
+Tools and technologies I use or am learning. [Project evidence and scope](TECHNOLOGY-EVIDENCE.md).
 
 ### Programming & data
 
-<p><img src="assets/icons/python-tile.svg" alt="Python" width="42" height="42"> &nbsp; <img src="assets/icons/sqlite-tile.svg" alt="SQL with SQLite" width="42" height="42"> &nbsp; </p>
-<p><img src="assets/badges/python.svg" alt="Python" height="24"> <img src="assets/badges/sql.svg" alt="SQL" height="24"> </p>
+<p><img src="assets/icons/python-tile.svg" alt="Python" width="42" height="42"> &nbsp; <img src="assets/icons/sqlite-tile.svg" alt="SQL with SQLite" width="42" height="42"> &nbsp; <img src="assets/icons/r-tile.svg" alt="R" width="42" height="42"> &nbsp; <img src="assets/icons/dax-tile.svg" alt="DAX" width="42" height="42"> &nbsp; <img src="assets/icons/powerquery-tile.svg" alt="Power Query (M)" width="42" height="42"> &nbsp; </p>
+<p><img src="assets/badges/python.svg" alt="Python" height="24"> <img src="assets/badges/sql.svg" alt="SQL" height="24"> <img src="assets/badges/r.svg" alt="R" height="24"> <img src="assets/badges/dax.svg" alt="DAX" height="24"> <img src="assets/badges/powerquery.svg" alt="Power Query (M)" height="24"> </p>
 
 ### Analytics & visualisation
 
-<p><img src="assets/icons/powerbi-tile.svg" alt="Power BI" width="42" height="42"> &nbsp; <img src="assets/icons/excel-tile.svg" alt="Excel" width="42" height="42"> &nbsp; <img src="assets/icons/pandas-tile.svg" alt="pandas" width="42" height="42"> &nbsp; <img src="assets/icons/numpy-tile.svg" alt="NumPy" width="42" height="42"> &nbsp; <img src="assets/icons/matplotlib-tile.svg" alt="Matplotlib" width="42" height="42"> &nbsp; </p>
-<p><img src="assets/badges/powerbi.svg" alt="Power BI" height="24"> <img src="assets/badges/excel.svg" alt="Excel" height="24"> <img src="assets/badges/pandas.svg" alt="pandas" height="24"> <img src="assets/badges/numpy.svg" alt="NumPy" height="24"> <img src="assets/badges/matplotlib.svg" alt="Matplotlib" height="24"> </p>
+<p><img src="assets/icons/powerbi-tile.svg" alt="Power BI" width="42" height="42"> &nbsp; <img src="assets/icons/excel-tile.svg" alt="Excel" width="42" height="42"> &nbsp; <img src="assets/icons/pandas-tile.svg" alt="pandas" width="42" height="42"> &nbsp; <img src="assets/icons/numpy-tile.svg" alt="NumPy" width="42" height="42"> &nbsp; <img src="assets/icons/matplotlib-tile.svg" alt="Matplotlib" width="42" height="42"> &nbsp; <img src="assets/icons/seaborn-tile.svg" alt="Seaborn" width="42" height="42"> &nbsp; <img src="assets/icons/plotly-tile.svg" alt="Plotly" width="42" height="42"> &nbsp; <img src="assets/icons/tableau-tile.svg" alt="Tableau" width="42" height="42"> &nbsp; </p>
+<p><img src="assets/badges/powerbi.svg" alt="Power BI" height="24"> <img src="assets/badges/excel.svg" alt="Excel" height="24"> <img src="assets/badges/pandas.svg" alt="pandas" height="24"> <img src="assets/badges/numpy.svg" alt="NumPy" height="24"> <img src="assets/badges/matplotlib.svg" alt="Matplotlib" height="24"> <img src="assets/badges/seaborn.svg" alt="Seaborn" height="24"> <img src="assets/badges/plotly.svg" alt="Plotly" height="24"> <img src="assets/badges/tableau.svg" alt="Tableau" height="24"> </p>
 
 ### Machine learning & statistical methods
 
-<p><img src="assets/icons/scikitlearn-tile.svg" alt="scikit-learn" width="42" height="42"> &nbsp; </p>
-<p><img src="assets/badges/sklearn.svg" alt="scikit-learn" height="24"> <img src="assets/badges/xgboost.svg" alt="XGBoost — dissertation methods" height="24"> <img src="assets/badges/arima.svg" alt="ARIMA — dissertation methods" height="24"> </p>
+<p><img src="assets/icons/scikitlearn-tile.svg" alt="scikit-learn" width="42" height="42"> &nbsp; <img src="assets/icons/tensorflow-tile.svg" alt="TensorFlow / Keras" width="42" height="42"> &nbsp; <img src="assets/icons/pytorch-tile.svg" alt="PyTorch" width="42" height="42"> &nbsp; <img src="assets/icons/statsmodels-tile.svg" alt="Statsmodels" width="42" height="42"> &nbsp; </p>
+<p><img src="assets/badges/sklearn.svg" alt="scikit-learn" height="24"> <img src="assets/badges/xgboost.svg" alt="XGBoost — dissertation methods" height="24"> <img src="assets/badges/arima.svg" alt="ARIMA — dissertation methods" height="24"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow / Keras" height="24"> <img src="assets/badges/pytorch.svg" alt="PyTorch" height="24"> <img src="assets/badges/statsmodels.svg" alt="Statsmodels" height="24"> </p>
 
 XGBoost and ARIMA are documented dissertation methods; the original forecasting pipeline has not been reproduced in this portfolio review.
 
 ### Development tools
 
-<p><img src="assets/icons/git-tile.svg" alt="Git" width="42" height="42"> &nbsp; <img src="assets/icons/github-tile.svg" alt="GitHub" width="42" height="42"> &nbsp; <img src="assets/icons/streamlit-tile.svg" alt="Streamlit" width="42" height="42"> &nbsp; </p>
-<p><img src="assets/badges/git.svg" alt="Git" height="24"> <img src="assets/badges/github.svg" alt="GitHub" height="24"> <img src="assets/badges/streamlit.svg" alt="Streamlit" height="24"> </p>
+<p><img src="assets/icons/git-tile.svg" alt="Git" width="42" height="42"> &nbsp; <img src="assets/icons/github-tile.svg" alt="GitHub" width="42" height="42"> &nbsp; <img src="assets/icons/streamlit-tile.svg" alt="Streamlit" width="42" height="42"> &nbsp; <img src="assets/icons/jupyter-tile.svg" alt="Jupyter Notebook" width="42" height="42"> &nbsp; <img src="assets/icons/vscode-tile.svg" alt="VS Code" width="42" height="42"> &nbsp; <img src="assets/icons/docker-tile.svg" alt="Docker" width="42" height="42"> &nbsp; <img src="assets/icons/githubactions-tile.svg" alt="GitHub Actions" width="42" height="42"> &nbsp; <img src="assets/icons/flask-tile.svg" alt="Flask" width="42" height="42"> &nbsp; <img src="assets/icons/spark-tile.svg" alt="Apache Spark / PySpark" width="42" height="42"> &nbsp; </p>
+<p><img src="assets/badges/git.svg" alt="Git" height="24"> <img src="assets/badges/github.svg" alt="GitHub" height="24"> <img src="assets/badges/streamlit.svg" alt="Streamlit" height="24"> <img src="assets/badges/jupyter.svg" alt="Jupyter Notebook" height="24"> <img src="assets/badges/vscode.svg" alt="VS Code" height="24"> <img src="assets/badges/docker.svg" alt="Docker" height="24"> <img src="assets/badges/githubactions.svg" alt="GitHub Actions" height="24"> <img src="assets/badges/flask.svg" alt="Flask" height="24"> <img src="assets/badges/spark.svg" alt="Apache Spark / PySpark" height="24"> </p>
 
 <p><img src="assets/badges/html.svg" alt="HTML" height="24"> <img src="assets/badges/css.svg" alt="CSS" height="24"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="24"></p>
 
@@ -97,8 +97,8 @@ HTML, CSS and JavaScript support my portfolio’s filters, case-study dialogs an
 
 ### Databases
 
-<p><img src="assets/icons/sqlite-tile.svg" alt="SQLite" width="42" height="42"> &nbsp; <img src="assets/icons/sqlserver-tile.svg" alt="Microsoft SQL Server" width="42" height="42"> &nbsp; </p>
-<p><img src="assets/badges/sqlite.svg" alt="SQLite" height="24"> <img src="assets/badges/sqlserver.svg" alt="SQL Server — local exercises" height="24"> </p>
+<p><img src="assets/icons/sqlite-tile.svg" alt="SQLite" width="42" height="42"> &nbsp; <img src="assets/icons/sqlserver-tile.svg" alt="Microsoft SQL Server" width="42" height="42"> &nbsp; <img src="assets/icons/mysql-tile.svg" alt="MySQL" width="42" height="42"> &nbsp; <img src="assets/icons/postgresql-tile.svg" alt="PostgreSQL" width="42" height="42"> &nbsp; </p>
+<p><img src="assets/badges/sqlite.svg" alt="SQLite" height="24"> <img src="assets/badges/sqlserver.svg" alt="SQL Server — local exercises" height="24"> <img src="assets/badges/mysql.svg" alt="MySQL" height="24"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="24"> </p>
 
 SQLite is used in the public analyses and enquiry prototype. SQL Server reflects local exercise experience; the evidence record keeps that scope explicit.
 
