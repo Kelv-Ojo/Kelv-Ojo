@@ -15,7 +15,7 @@ I’m targeting graduate and junior roles in **data analytics, business intellig
 
 I am currently undertaking the **IT Support Skills Bootcamp with Netcom Training** and participating in the **Orcawise RAIMS AI governance work experience programme**. Training and personal labs are distinguished from commercial experience. My latest personal IT operations lab includes PowerShell access checks, SQLite asset/incident reporting, state-change tests and a tested database restore. Active Directory and Group Policy administration remain planned lab work, not claimed deployment experience.
 
-[Data, Analytics & AI portfolio](https://kelv-ojo.github.io/) · [IT, Systems & Technology portfolio](https://kelvin-ojogbede-it.netlify.app/)
+[Data, Analytics & AI portfolio](https://kelv-ojo.github.io/) · [IT, Systems & Technology portfolio](https://kelv-ojo-it.netlify.app/)
 
 I use **Python, SQL, Power BI and Excel** to investigate practical questions, check the data and communicate useful findings. As a **Customer Service Advisor at AT Management**, and previously a **Student Residential Coordinator at Mezzino**, I have handled enquiries, maintained CRM records, investigated problems and coordinated with internal teams. I have full UK right to work and do not require sponsorship.
 
