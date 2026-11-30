@@ -9,3 +9,5 @@
 - Profile cover and fallback charts: original SVG presentation generated for this profile; chart counts come only from the public-data snapshot.
 
 See `assets/asset-sources.json` for source URLs/paths and hashes. No reference screenshot portrait, biography, contribution numbers or awards were copied.
+
+Devicon copyright and MIT notice: [assets/licenses/DEVICON-LICENSE.txt](assets/licenses/DEVICON-LICENSE.txt). Technology marks remain their owners’ trademarks; no endorsement or certification is implied.
